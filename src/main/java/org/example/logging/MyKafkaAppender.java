@@ -1,3 +1,5 @@
+package org.example.logging;
+
 import org.apache.kafka.clients.producer.KafkaProducer;
 import org.apache.kafka.clients.producer.ProducerRecord;
 import org.apache.logging.log4j.core.*;
@@ -11,7 +13,7 @@ import java.io.Serializable;
 import java.util.Properties;
 
 @Plugin(
-        name = "MyKafkaAppender",
+        name = "org.example.logging.MyKafkaAppender",
         category = Core.CATEGORY_NAME,
         elementType = Appender.ELEMENT_TYPE,
         printObject = true
